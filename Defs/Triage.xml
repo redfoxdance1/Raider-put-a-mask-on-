@@ -1,0 +1,27 @@
+<Defs>
+  <JobDef>
+    <defName>Triage_Bandage</defName>
+    <label>Triage!</label>
+    <driverClass>Triage.JobDriver_Bandage</driverClass>
+    <reportString>Triage!</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+  <JobDef>
+    <defName>Triage_BandageWithMedicine</defName>
+    <label>Triage!</label>
+    <driverClass>Triage.JobDriver_Medicated</driverClass>
+    <reportString>Triage!</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+  <WorkGiverDef>
+    <defName>Triage_BandageBleeding</defName>
+    <label>Triage!</label>
+    <giverClass>Triage.WorkGiver_Bandage</giverClass>
+    <workType>Doctor</workType>
+    <priorityInType>0</priorityInType>
+    <verb>bandage</verb>
+    <gerund>bandaging</gerund>
+    <scanThings>true</scanThings>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+</Defs>

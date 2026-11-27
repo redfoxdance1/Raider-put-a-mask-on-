@@ -1,0 +1,8 @@
+<ModMetaData>
+  <name>Raider, put a mask on!</name>
+  <author>Triage! Project</author>
+  <modVersion>1.2.2</modVersion>
+  <packageId>zynko.triage</packageId>
+  <supportedVersions><li>1.6</li></supportedVersions>
+  <description>Several doctors can treat separate bleeding wounds on one patient. Right-click a downed humanlike or a colonist in bed, open the Triage! menu, and choose whether to use medicine. Each doctor continues through the available wounds. Undrafted doctors can also assist colonists automatically without medicine.</description>
+</ModMetaData>
